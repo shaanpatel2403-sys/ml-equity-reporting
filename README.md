@@ -4,7 +4,7 @@ Data and code for the cross-sectional study of 541 machine learning clinical pre
 
 | File | Contents |
 |---|---|
-| `equity_items.csv` | One row per model (542 rows; 541 analyzed; model 225 was retracted) |
+| `equity_items.csv` | One row per model (542 rows; 541 analyzed) |
 | `equity_codebook.csv` | Items, definitions, values and decision rules |
 | `equity_analysis.py` | Computes all results; writes `equity_results.json` |
 | `equity_figures.py` | Draws Figures 1 to 3 |
